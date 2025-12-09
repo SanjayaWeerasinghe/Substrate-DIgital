@@ -222,7 +222,7 @@ mod runtime {
 	#[runtime::pallet_index(6)]
 	pub type Sudo = pallet_sudo;
 
-	// Include the custom logic from the pallet-template in the runtime.
+	// Add the digital notarized contract pallet
 	#[runtime::pallet_index(7)]
-	pub type Template = pallet_template;
+	pub type DigitalNotarizedContract = pallet_digital_notarized_contract;
 }

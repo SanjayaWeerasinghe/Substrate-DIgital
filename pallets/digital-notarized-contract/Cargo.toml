@@ -1,6 +1,6 @@
 [package]
-name = "pallet-template"
-description = "FRAME pallet template for defining custom runtime logic."
+name = "pallet-digital-notarized-contract"
+description = "FRAME pallet for digital notarized contracts with three-party management and cryptographic verification."
 version = "0.1.0"
 license = "Unlicense"
 authors.workspace = true
@@ -18,6 +18,9 @@ frame-benchmarking = { optional = true, workspace = true }
 frame-support.workspace = true
 frame-system.workspace = true
 scale-info = { features = ["derive"], workspace = true }
+sp-std.workspace = true
+sp-runtime.workspace = true
+log = { default-features = false, workspace = true }
 
 [dev-dependencies]
 sp-core = { default-features = true, workspace = true }
@@ -32,6 +35,9 @@ std = [
 	"frame-support/std",
 	"frame-system/std",
 	"scale-info/std",
+	"sp-std/std",
+	"sp-runtime/std",
+	"log/std",
 ]
 runtime-benchmarks = [
 	"frame-benchmarking/runtime-benchmarks",
